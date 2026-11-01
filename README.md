@@ -1,18 +1,40 @@
-# 💫 About Me:
-Java Backend Developer with 2+ years of experience in fintech and banking production systems<br><br>Strong expertise in Java, Spring Boot, and RESTful API development<br><br>Skilled in SQL optimization and database performance tuning<br><br>Hands-on experience working in Linux/Unix environments<br><br>Proficient in Application Performance Monitoring using Dynatrace<br><br>Experienced in real-time transaction processing systems<br><br>Strong in root cause analysis, incident management, and production support<br><br>Focused on backend performance tuning and system reliability<br><br>Build scalable, secure, and high-availability backend solutions<br><br>Comfortable working in Agile and fast-paced development environments
+# Hi, I'm Prasad Patil 👋
 
+**Java Backend Developer | Spring Boot • SQL • Linux | Production Support & VAPT Remediation | Exploring GenAI (LLM, RAG, LangChain)**
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/prasad-patil-593360172) 
-
-# 💻 Tech Stack:
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-000?style=for-the-badge&logo=apachekafka) ![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white) ![Apache Tomcat](https://img.shields.io/badge/apache%20tomcat-%23F8DC75.svg?style=for-the-badge&logo=apache-tomcat&logoColor=black) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white) ![Webpack](https://img.shields.io/badge/webpack-%238DD6F9.svg?style=for-the-badge&logo=webpack&logoColor=black)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=patilprasad439&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=patilprasad439&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=patilprasad439&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+I build and support high-availability backend systems in fintech and banking, with 2+ years of experience in real-time transaction processing in production.
 
 ---
-[![](https://visitcount.itsvg.in/api?id=patilprasad439&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 🔧 What I Do
+
+- **Backend development:** REST APIs with Java and Spring Boot for transaction-heavy systems
+- **Database performance:** SQL query optimization and tuning (MySQL, SQL Server, MongoDB)
+- **Production support:** Root cause analysis, incident management, Linux/Unix troubleshooting
+- **Monitoring:** Application performance monitoring with Dynatrace
+- **Security remediation (VAPT):** Fixing vulnerabilities reported in VAPT audits and coordinating with infra, DB, and dev teams to close them on time
+
+## 🤖 Currently Building (GenAI)
+
+- LLM applications using **LangChain** and **LangGraph**
+- **RAG** pipelines with vector databases (Chroma / FAISS / pgvector)
+- AI tools for backend and support workflows, e.g. [CV-Parser-AI](https://github.com/patilprasad439/CV-Parser-AI)
+
+## 🛠️ Tech Stack
+
+**Backend:** ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=springboot&logoColor=white) ![Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=flat&logo=apachekafka&logoColor=white) ![Tomcat](https://img.shields.io/badge/Tomcat-F8DC75?style=flat&logo=apachetomcat&logoColor=black)
+
+**Databases:** ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white) ![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat&logo=microsoftsqlserver&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
+
+**Ops & Tools:** ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black) ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white) ![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat&logo=jira&logoColor=white) Dynatrace
+
+**AI / GenAI:** ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white) LangGraph • RAG • Vector DB • LLM APIs
+
+## 📊 GitHub Stats
+
+![Stats](https://github-readme-stats.vercel.app/api?username=patilprasad439&show_icons=true&theme=tokyonight)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=patilprasad439&layout=compact&theme=tokyonight)
+
+## 📫 Connect
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/prasad-patil-593360172)
